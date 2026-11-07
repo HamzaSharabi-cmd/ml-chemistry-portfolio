@@ -1,0 +1,17 @@
+compound,halogen,chain_length,mw,bp
+chloromethane,Cl,1,50.49,-24.2
+chloroethane,Cl,2,64.51,12.3
+1-chloropropane,Cl,3,78.54,46.6
+1-chlorobutane,Cl,4,92.57,78.4
+1-chloropentane,Cl,5,106.59,107.8
+1-chlorohexane,Cl,6,120.62,135.0
+1-chloroheptane,Cl,7,134.65,159.0
+1-chlorooctane,Cl,8,148.67,183.0
+bromomethane,Br,1,94.94,3.6
+bromoethane,Br,2,108.97,38.4
+1-bromopropane,Br,3,122.99,71.0
+1-bromobutane,Br,4,137.02,101.6
+1-bromopentane,Br,5,151.04,129.8
+1-bromohexane,Br,6,165.07,155.0
+1-bromoheptane,Br,7,179.10,180.0
+1-bromooctane,Br,8,193.13,
